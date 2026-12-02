@@ -1,0 +1,8 @@
+name = "linuo-nav"
+main = "workers.js"
+compatibility_date = "2026-12-02"
+
+[[kv_namespaces]]
+binding = "CARD_ORDER"
+id = "1f53f12a291c4bcd95b618d28d487d94"
+
